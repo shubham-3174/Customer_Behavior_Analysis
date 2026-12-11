@@ -82,9 +82,6 @@ The Power BI dashboard provides an interactive view of the analyzed data.
 - Interactive Filters and Slicers
 - Data-driven Insights
 
-> Add your Power BI dashboard screenshot here.
-
-![Power BI Dashboard](images/dashboard.png)
 
 ## 🎯 Results & Insights
 
